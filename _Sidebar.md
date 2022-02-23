@@ -1,0 +1,78 @@
+<h1><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki">🚀DDuck-SSang🚀</a></li></h1>
+<h1>💼팀 규칙</h1>
+  <ul>
+    <li><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#pr-commit-%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</a></li>
+    <li><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF">트러블 슈팅 템플릿</a></li>
+  </ul>
+
+<h1>🪄트러블 슈팅</h1>
+  <ul>
+    <li>
+      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/RTL-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%97%90%EC%84%9C-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%95%A8%EC%88%98-render-%ED%98%B8%EC%B6%9C-%EC%97%90%EB%9F%AC">
+        RTL 테스트 에서 비동기 함수 render 호출 에러
+      </a>
+    </li>
+  </ul>
+<h1>📚개발</h1>
+  <details>
+    <summary>
+      기술공유
+    <summary>
+    <ul>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Fontawesome-Icon-React-%EC%A0%81%EC%9A%A9%EB%B0%A9%EB%B2%95">
+          Fontawesome Icon React 적용방법
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5Bclassnames%5D-classnames-bind-%ED%95%A8%EC%88%98%EC%99%80-classnames-%ED%95%A8%EC%88%98%EC%9D%98-%EC%B0%A8%EC%9D%B4">
+          [classnames] classnames/bind 함수와 classnames 함수의 차이
+        </a>
+      </li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      레퍼런스
+    <summary>
+    <ul>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Testing-Library-Usage">
+          testing library
+        </a>
+      </li>
+    </ul>
+  </details>
+
+<h1>🗓회의록</h1>
+  <details>
+    <summary>
+      위클리
+    <summary>
+    <ul>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220118-%ED%99%94">
+          220118 화
+        </a>
+      </li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      데일리
+    <summary>
+    <ul>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220127-%EB%AA%A9">
+          220127 목
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
+          220128 금
+        </a>
+      </li>
+    </ul>
+  </details>
