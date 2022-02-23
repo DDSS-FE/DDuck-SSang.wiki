@@ -1,5 +1,3 @@
-# Fontawesome Icon React 적용방법
-
 출처 :
 - [https://fontawesome.com/v5.15/how-to-use/on-the-web/using-with/react](https://fontawesome.com/v5.15/how-to-use/on-the-web/using-with/react)
 - [https://dev.to/vuongddang/how-to-use-fontawesome-in-next-js-5bl5](https://dev.to/vuongddang/how-to-use-fontawesome-in-next-js-5bl5)
