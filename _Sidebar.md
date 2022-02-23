@@ -15,9 +15,7 @@
   </ul>
 <h1>📚개발</h1>
   <details>
-    <summary>
-      기술공유
-    <summary>
+    <summary>기술공유</summary>
     <ul>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Fontawesome-Icon-React-%EC%A0%81%EC%9A%A9%EB%B0%A9%EB%B2%95">
@@ -33,9 +31,7 @@
   </details>
 
   <details>
-    <summary>
-      레퍼런스
-    <summary>
+    <summary>레퍼런스</summary>
     <ul>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Testing-Library-Usage">
@@ -47,9 +43,7 @@
 
 <h1>🗓회의록</h1>
   <details>
-    <summary>
-      위클리
-    <summary>
+    <summary>위클리</summary>
     <ul>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220118-%ED%99%94">
@@ -60,9 +54,7 @@
   </details>
 
   <details>
-    <summary>
-      데일리
-    <summary>
+    <summary>데일리</summary>
     <ul>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220127-%EB%AA%A9">
