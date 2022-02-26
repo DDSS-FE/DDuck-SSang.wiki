@@ -12,6 +12,11 @@
         RTL 테스트 에서 비동기 함수 render 호출 에러
       </a>
     </li>
+    <li>
+      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Dynamic-Routing%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%9C-Page-Component%EC%97%90%EC%84%9C-param%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%B4-404-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A1%9C-%EB%A6%AC%EB%94%94%EB%A0%89%EC%85%98%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EB%B0%A9%EB%B2%95">
+        Dynamic Routing을 적용한 Page Component에서 param을 활용해 404 페이지로 리디렉션하기 위한 방법
+      </a>
+    </li>
   </ul>
 <h1>📚개발</h1>
   <details>
