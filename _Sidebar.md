@@ -31,6 +31,11 @@
   <details>
   <summary>Git 관련 이슈</summary>
   <ul>
+    <li>
+      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Git-branch-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C">
+        Git branch 동기화 문제
+      </a>
+    </li>
   </ul>
   </details>
 
