@@ -12,7 +12,7 @@
 
 - 비슷한 현상의 사례를 찾아본 결과 2가지 방법으로 요약할 수 있었다.
 
-### 방법 1.canvas width 덮어쓰기
+### 방법 1. canvas width 덮어쓰기
 ```tsx
 this.ctx.canvas.width = this.ctx.canvas.width;
 ```
