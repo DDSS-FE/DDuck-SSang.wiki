@@ -28,6 +28,26 @@
   </ul>
   </details>
 
+  <details>
+  <summary>Git 관련 이슈</summary>
+  <ul>
+  </ul>
+  </details>
+
+  <details>
+  <summary>React 관련 이슈</summary>
+  <ul>
+  </ul>
+  </details>
+
+  <details>
+  <summary>기타 이슈</summary>
+  <ul>
+  </ul>
+  </details>
+
+
+
 <h1>📚개발</h1>
   <details>
     <summary>기술공유</summary>
