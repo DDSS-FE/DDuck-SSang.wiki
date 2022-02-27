@@ -46,12 +46,15 @@
   </details>
 
   <details>
-  <summary>기타 이슈</summary>
-  <ul>
-  </ul>
+    <summary>기타 이슈</summary>
+      <ul>
+        <li>
+          <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Canvas-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%88%84%EC%A0%81-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%AC%B8%EC%A0%9C">
+             [기타] Canvas 렌더링 중첩 문제
+          </a>
+        </li>
+      </ul>
   </details>
-
-
 
 <h1>📚개발</h1>
   <details>
