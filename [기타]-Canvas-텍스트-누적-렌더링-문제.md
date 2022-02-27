@@ -19,7 +19,21 @@ this.ctx.canvas.width = this.ctx.canvas.width;
 
 ### 방법 2. clearRect 메서드 사용
 ```tsx
-clearRect 사용
+useEffect(() => {
+    const ctx = canvasRef.current?.getContext('2d');
+
+    if (!!ctx && canvasRef.current) {
+      ctx.clearRect(0, 0, canvasRef.current.width, canvasRef.current.height);
+      new Chart(ctx, {
+        type, //'candle',
+        data,
+        // option: {
+        //   candleColorB: 'rgb(93,200,135)',
+        //   candleColorS: 'rgb(225,84,96)',
+        // },
+      });
+    }
+  }, [type, data]);
 ```
 
 # 4️⃣ 최종 해결방법
