@@ -6,18 +6,28 @@
   </ul>
 
 <h1>🪄트러블 슈팅</h1>
+  <details>
+  <summary>Test 관련 이슈</summary>
   <ul>
     <li>
       <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/RTL-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%97%90%EC%84%9C-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%95%A8%EC%88%98-render-%ED%98%B8%EC%B6%9C-%EC%97%90%EB%9F%AC">
         RTL 테스트 에서 비동기 함수 render 호출 에러
       </a>
     </li>
-    <li>
+  </ul>
+  </details>
+
+  <details>
+  <summary>Next.js 관련 이슈</summary>
+  <ul>
+      <li>
       <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Dynamic-Routing%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%9C-Page-Component%EC%97%90%EC%84%9C-param%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%B4-404-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A1%9C-%EB%A6%AC%EB%94%94%EB%A0%89%EC%85%98%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EB%B0%A9%EB%B2%95">
         Dynamic Routing을 적용한 Page Component에서 param을 활용해 404 페이지로 리디렉션하기 위한 방법
       </a>
     </li>
   </ul>
+  </details>
+
 <h1>📚개발</h1>
   <details>
     <summary>기술공유</summary>
