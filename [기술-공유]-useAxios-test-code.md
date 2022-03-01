@@ -121,3 +121,13 @@ function useAxios<S>(url: string): ReturnType<S> {
 
 export default useAxios;
 ```
+
+# useAxios 구현 원리
+
+- useEffect에서 fetchData를 실행시킨다.
+- fetchData를 처음 실행시키고 난 다음에 다시 useEffect를 만나게 되면?
+useEffect의 deps = [fetchData]인 상태이기 때문에 다시한번 useEffect된다. 
+무한 페칭이 걸린다.
+- 따라서 fetchData를 useCallback으로 감싸고 deps = [url]을 주면 
+fetchData를 호출한 다음 fetchData가 변경되었는지를 판단했을 때 url의 변화가 없으므로 memoization된 fetchData를 기준으로 비교하여 변경되지 않았다고 판단한다.
+- fetchData가 변경되지 않으면 useEffect도 실행되지 않는다.
