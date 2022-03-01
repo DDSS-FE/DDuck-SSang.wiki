@@ -32,7 +32,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5BNextjs%5D-Nextjs%EC%97%90%EC%84%9C-%EB%A1%9C%EC%BB%AC-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80%EA%B0%80-undefined%EC%9D%B8-%EC%9D%B4%EC%9C%A0%3F-Nextjs-Server-Error-:-localStorage-is-not-defined">
+      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Nextjs%EC%97%90%EC%84%9C-%EB%A1%9C%EC%BB%AC-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80%EA%B0%80-undefined%EC%9D%B8-%EC%9D%B4%EC%9C%A0%3F-Nextjs-Server-Error-:-localStorage-is-not-defined">
         Nextjs에서 로컬 스토리지가 undefined인 이유? Nextjs Server Error : localStorage is not defined
       </a>
     </li>
