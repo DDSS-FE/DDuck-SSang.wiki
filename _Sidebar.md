@@ -92,22 +92,31 @@
 
 <h1>🗓회의록</h1>
   <details>
-    <summary>위클리</summary>
-    <ul>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220118-%ED%99%94">
-          220118 화
-        </a>
-      </li>
-    </ul>
-  </details>
-
-  <details>
     <summary>데일리</summary>
     <ul>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220127-%EB%AA%A9">
           220127 목
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220118-%ED%99%94">
+          220118 화
+        </a>
+      </li>
+     <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220120-%EB%AA%A9">
+          220120 목
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220124-%EC%9B%94">
+          220124 월
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220126-%EC%88%98">
+          220126 수
         </a>
       </li>
       <li>
@@ -125,9 +134,19 @@
           220202 수
         </a>
       </li>
+            <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220203-%EB%AA%A9">
+          220203 목
+        </a>
+      </li>
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EA%B8%88">
           220204 금
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220207-%EC%9B%94">
+          220207 월
         </a>
       </li>
       <li>
