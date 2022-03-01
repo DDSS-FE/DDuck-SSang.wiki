@@ -1,0 +1,1 @@
+[window is not defined dynamic import 방법 - Google Search](https://www.google.com/search?q=window+is+not+defined+dynamic+import+%EB%B0%A9%EB%B2%95&oq=window+is+not+defined+dynamic+import+%EB%B0%A9%EB%B2%95&aqs=chrome..69i57j33i160.10613j0j7&sourceid=chrome&ie=UTF-8)
