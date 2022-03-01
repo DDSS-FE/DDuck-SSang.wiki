@@ -83,8 +83,8 @@
     <summary>레퍼런스</summary>
     <ul>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Testing-Library-Usage">
-          testing library
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Reference">
+          Reference
         </a>
       </li>
     </ul>
