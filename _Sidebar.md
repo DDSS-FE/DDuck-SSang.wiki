@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki">🚀DDuck-SSang🚀</a></li></h1>
-<h1>💼팀 규칙</h1>
+<h1>💼 팀 규칙</h1>
   <ul>
     <li><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#pr-commit-%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</a></li>
     <li><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF">트러블 슈팅 템플릿</a></li>
