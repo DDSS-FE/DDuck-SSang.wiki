@@ -42,6 +42,11 @@
   <details>
   <summary>React 관련 이슈</summary>
   <ul>
+    <li>
+      <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5BReact%5D-Objeects-are-not-avlid-as-a-React-child-Error">
+        [React] Objects are not valid as a React child Error
+      </a>
+    </li>
   </ul>
   </details>
 
