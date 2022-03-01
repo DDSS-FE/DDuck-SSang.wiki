@@ -133,7 +133,7 @@
 
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EB%AA%A9">
-          220204 목
+          2202044 목
         </a>
       </li>
       <li>
