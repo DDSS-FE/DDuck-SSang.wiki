@@ -131,11 +131,6 @@
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EB%AA%A9">
-          2202044 목
-        </a>
-      </li>
-      <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220208-%ED%99%94">
           220208 화
         </a>
