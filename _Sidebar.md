@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki">🚀DDuck-SSang🚀</a></li></h1>
+<h1><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki">:rocket: DDuck-SSang :rocket:</a></li></h1>
 <h1>:memo: 팀 규칙</h1>
   <ul>
     <li><a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98#pr-commit-%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</a></li>
