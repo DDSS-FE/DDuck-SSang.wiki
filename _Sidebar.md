@@ -130,7 +130,6 @@
           220204 금
         </a>
       </li>
-
       <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EB%AA%A9">
           2202044 목
