@@ -6,7 +6,7 @@
     <li><a href="https://docs.google.com/spreadsheets/d/1kiDpVJO_8sZXB1I-O30Ql1JRbx16ASHKXzHPeVV1BiQ/edit?usp=sharing">업무 계획서</a></li>
   </ul>
 
-<h1>🪄트러블 슈팅</h1>
+<h1>:bug: 트러블 슈팅</h1>
   <details>
   <summary>Test 관련 이슈</summary>
   <ul>
@@ -62,7 +62,7 @@
       </ul>
   </details>
 
-<h1>📚개발</h1>
+<h1>📚 개발</h1>
   <details>
     <summary>기술공유</summary>
     <ul>
@@ -90,7 +90,7 @@
     </ul>
   </details>
 
-<h1>🗓회의록</h1>
+<h1>🗓 회의록</h1>
   <details>
     <summary>데일리</summary>
     <ul>
