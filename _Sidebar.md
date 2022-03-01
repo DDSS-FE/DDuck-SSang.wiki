@@ -80,7 +80,7 @@
           </a>
         </li>
         <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80-%EC%9D%B4%EC%8A%88%5D-MUI-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC--findDOMNode-is-deprecated-in-StrictMode.">
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/MUI-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC--findDOMNode-is-deprecated-in-StrictMode.https:--github.com-DDSS-FE-DDuck-SSang-wiki-_new">
           MUI 관련 에러 findDOMNode is deprecated in StrictMode.
         </a>
       </li>
