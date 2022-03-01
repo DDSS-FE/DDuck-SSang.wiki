@@ -115,72 +115,55 @@
           220128 금
         </a>
       </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220131-%EC%9B%94">
+          220131 월
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220202-%EC%88%98">
+          220202 수
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EA%B8%88">
+          220204 금
+        </a>
+      </li>
 
-
-
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220204-%EB%AA%A9">
+          220204 목
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220208-%ED%99%94">
+          220208 화
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220209-%EC%88%98">
+          220209 수
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220210-%EB%AA%A9">
+          220210 목
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220211-%EA%B8%88">
+          220211 금
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220214-%EC%9B%94">
+          220214 월
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220128-%EA%B8%88">
-          220128 금
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/220215-%ED%99%94">
+          220215 화
         </a>
       </li>
     </ul>
