@@ -90,11 +90,6 @@
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Canvas-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%88%84%EC%A0%81-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%AC%B8%EC%A0%9C">
-          Canvas 텍스트 누적 렌더링 문제
-        </a>
-      </li>
-      <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Cors-%EC%97%90%EB%9F%AC">
           Cors 에러
         </a>
