@@ -75,11 +75,6 @@
     <summary>기타 이슈</summary>
       <ul>
         <li>
-          <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Canvas-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%88%84%EC%A0%81-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%AC%B8%EC%A0%9C">
-            Canvas 렌더링 중첩 문제
-          </a>
-        </li>
-        <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/MUI-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC--findDOMNode-is-deprecated-in-StrictMode.https:--github.com-DDSS-FE-DDuck-SSang-wiki-_new">
           MUI 관련 에러 findDOMNode is deprecated in StrictMode.
         </a>
