@@ -90,11 +90,6 @@
         </a>
       </li>
       <li>
-        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Cors-%EC%97%90%EB%9F%AC">
-          Cors 에러
-        </a>
-      </li>
-      <li>
         <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/%5B%EA%B8%B0%ED%83%80%5D-Nodemon-Powershell-%EC%B6%A9%EB%8F%8C-%EB%AC%B8%EC%A0%9C">
           Nodemon Powershell 충돌 문제
         </a>
