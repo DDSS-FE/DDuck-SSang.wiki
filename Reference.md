@@ -30,6 +30,8 @@
 
 - [Common mistakes with React Testing Library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library "https://kentcdodds.com/blog/common-mistakes-with-react-testing-library")
 
+- https://playwright.dev/
+
 ### React
 
 - [React 에서 key값을 index로 하면 안되는 이유](https://sambalim.tistory.com/150 "https://sambalim.tistory.com/150")
@@ -45,3 +47,7 @@
 ### Abbreviation
 
 - [Abbreviations.com](https://www.abbreviations.com/ "https://www.abbreviations.com/")
+
+### strapi
+
+- https://strapi.io/
