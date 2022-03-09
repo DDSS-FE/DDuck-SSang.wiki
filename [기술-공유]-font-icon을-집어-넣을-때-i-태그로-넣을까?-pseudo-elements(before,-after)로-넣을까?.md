@@ -71,3 +71,10 @@ But, we should not also use img **because even empty src sends a request to serv
 > 1. **폼(form, input...) 태그와 이미지 태그(img)는 가상선택자가 적용되지 않는다.(이 부분은 지금까지도 몰랐던 사실.. 예시를 만들면서 알게됨)**[가상선택자 이슈](https://stackoverflow.com/questions/2587669/can-i-use-a-before-or-after-pseudo-element-on-an-input-field)
 > 2. ie7 이하버전은 지원하지 않는다.
 > 3. ie8 이하버전은 더블콜론(::)이 적용되지 않음
+
+# 결론
+우리는 fontawesomeIcon을 사용하는데 docs를 보면 태그 대신 가상 선택자를 사용했을 때 복잡하고 오류가 날 수 있다고 한다.
+
+https://fontawesome.com/v5/docs/web/advanced/css-pseudo-elements
+
+![image](https://user-images.githubusercontent.com/59217352/157431588-e5392ba4-8f74-4299-afdc-68ac5ce40abc.png)
