@@ -6,9 +6,9 @@
 
 스타일과 일관성이 있는 이점뿐만 아니라
 
-현재로서는 단순히 함수 호이스팅의 장점을 얻을 수 없다.
+현재로서는 단순히 함수 호이스팅의 장점을 얻을 수 없습니다.
 
-또한 기존 유형을 사용하여 함수의 유형을 선언합니다.
+또한 기존 유형을 사용하여 함수의 타입을 선언합니다.
 
 [React with TypeScript: Components as Function Declarations vs. Function Expressions](https://blog.echobind.com/react-with-typescript-components-as-function-declarations-vs-function-expressions-e433ac8d6938)
 
@@ -36,7 +36,7 @@ Sadly, this is not valid. Instead of investigating deeper, I decided to stick wi
 
 함수 표현식으로 React 컴포넌트를 입력할 때(예: i.e. `const MyComponent: React.FC<Props>`)는 다음과 같은 질문을 던져야 합니다. "이 변수 MyComponent는 **what *type of value***를 가지고 있습니까?"
 
-*function type*에 주석을 다는 이유는 **이 변수가 *function*를 가지고 있기 때문입니다. React.FC는 "React Function Component"를 나타냅니다**. 그래서 이렇게 쳐요.
+*function type*에 주석을 다는 이유는 **이 변수가 *function*를 가지고 있기 때문입니다. React.FC는 "React Function Component"를 나타냅니다**.
 
 # **Typing a React Component as a Function Declaration**
 
@@ -54,7 +54,7 @@ function MyComponent(): React.ReactNode {
 }
 ```
 
-이제 TypeScript는 이 함수가 특정 유형의 리액트노드를 반환한다는 것을 알고 있습니다. 이전에 ReactNode를 보지 못한 경우 **@type/react 선언 파일**에서 다음과 같은 유니언 유형임을 알 수 있습니다.
+이제 TypeScript는 이 함수가 특정 유형의 리액트노드를 반환한다는 것을 알고 있습니다. 이전에 ReactNode를 보지 못한 경우 **@type/react 선언 파일**에서 다음과 같은 유니온 유형임을 알 수 있습니다.
 
 ```tsx
 type ReactNode = ReactChild | ReactFragment | ReactPortal | boolean | null | undefined;
