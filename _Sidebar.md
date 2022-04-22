@@ -176,6 +176,11 @@
           classnames/bind 함수와 classnames 함수의 차이
         </a>
       </li>
+      <li>
+        <a href="https://github.com/DDSS-FE/DDuck-SSang/wiki/Jest%EC%99%80-Testing-Library">
+          Jest와 Testing Library
+        </a>
+      </li>
     </ul>
   </details>
     <li>
